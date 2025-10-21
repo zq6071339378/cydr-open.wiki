@@ -6,8 +6,8 @@ The the open platform (International Edition) for Car Friend is committed to pro
 |production environment|||
 |development environment|||
 *** About the development environment
-1. The data of production environment and development environment are completely separated and independent, and there is no intersection.
-1. All the devices in the development environment are virtual devices, and there are no real devices.
-1. The car washer machine and other equipment you buy in our company will appear in the production environment for your use.
-1. If you need to perform a real machine test, use the production environment.
-1. Data in the development environment is not guaranteed to be completely reliable, and unplanned data adjustments may occur due to business adjustments,Please refer to the real-time data of the interface.
+- The data of production environment and development environment are completely separated and independent, and there is no intersection.
+- All the devices in the development environment are virtual devices, and there are no real devices.
+- The car washer machine and other equipment you buy in our company will appear in the production environment for your use.
+- If you need to perform a real machine test, use the production environment.
+- Data in the development environment is not guaranteed to be completely reliable, and unplanned data adjustments may occur due to business adjustments,Please refer to the real-time data of the interface.
