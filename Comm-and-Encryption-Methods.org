@@ -6,14 +6,14 @@
 |sign|Yes|string|Request content signature|
 *** Signature rules:
 - Generation rule of sign field in HTTP request header:
-#+BEGIN_EXAMPLE
+#+BEGIN_SRC R
 Openid is the encrypted content,The first 13 bytes of the secret and the last three bits of the time stamp (MS) are spliced into the encryption key (16 bits in total),The encryption method is AES.
-#+END_EXAMPLE
+#+END_SRC
 |Parameter name|Type|Illustration|
 |openId|String|The communication ID assigned by the open platform can be viewed in the merchant's background.|
 |secret|String|The communication key distributed by the open platform can be viewed or reset in the merchant's background.If lost or leaked, please reset the key in the merchant's background in time.|
 - Encryption method demo(Java):
-#+BEGIN_EXAMPLE
+#+BEGIN_SRC java
 import javax.crypto.Cipher;
 import javax.crypto.spec.SecretKeySpec;
 import java.nio.charset.StandardCharsets;
@@ -46,12 +46,12 @@ public class Sign {
         System.out.println("encode:" + encode);
     }
 }
-#+END_EXAMPLE
+#+END_SRC
 - Encryption test：
 If openid is aaaaaaaaaaaaaaaa，secret is bbbbbbbbbbbbbbbb，time stamp is 1613633983928， and the splicing encryption key is bbbbbbbbbbbbb928 the sign after encryption is:
-#+BEGIN_EXAMPLE
+#+BEGIN_SRC java
 036ytW2zWyI0V6JqEhCDrrH9YiW31PkQLodR694kwTs=
-#+END_EXAMPLE
+#+END_SRC
 
 
 
