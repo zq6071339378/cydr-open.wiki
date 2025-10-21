@@ -1,2 +1,4 @@
 ** HomePage
 - [[https://github.com/zq6071339378/cydr-open/wiki/HomePage][HomePage]]
+** Comm and Encryption Methods
+- [[https://github.com/zq6071339378/cydr-open/wiki/Comm-and-Encryption-Methods][Comm and Encryption Methods]]
